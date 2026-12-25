@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "dbtimetables",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "news": {
+      "0.2.2": {
+        "en": "the admin shows the GitHub owner instead of \"undefined\" when installing from GitHub",
+        "de": "Der Admin zeigt bei der Installation von GitHub den Besitzer statt „undefined“",
+        "ru": "При установке с GitHub админка показывает владельца вместо «undefined»",
+        "pt": "O admin mostra o proprietário do GitHub em vez de \"undefined\" ao instalar a partir do GitHub",
+        "nl": "De admin toont bij installatie vanaf GitHub de eigenaar in plaats van \"undefined\"",
+        "fr": "L'admin affiche le propriétaire GitHub au lieu de « undefined » lors de l'installation depuis GitHub",
+        "it": "L'admin mostra il proprietario GitHub invece di \"undefined\" durante l'installazione da GitHub",
+        "es": "El admin muestra el propietario de GitHub en lugar de \"undefined\" al instalar desde GitHub",
+        "pl": "Admin pokazuje właściciela GitHub zamiast „undefined” podczas instalacji z GitHub",
+        "uk": "Під час встановлення з GitHub адмінка показує власника замість «undefined»",
+        "zh-cn": "从 GitHub 安装时，管理界面显示所有者而不是 \"undefined\""
+      },
       "0.2.1": {
         "en": "ioBroker now shows a notice before updating from 0.1.x, explaining the switch to OpenBoards and the subscriptions it needs",
         "de": "ioBroker zeigt jetzt vor dem Update von 0.1.x einen Hinweis zum Wechsel auf OpenBoards und den dafür nötigen Abos",
@@ -163,6 +176,7 @@
     "dataSource": "poll",
     "icon": "dbtimetables.png",
     "extIcon": "https://raw.githubusercontent.com/aSilentSniper/ioBroker.dbtimetables/master/admin/dbtimetables.png",
+    "readme": "https://github.com/aSilentSniper/ioBroker.dbtimetables/blob/main/README.md",
     "adminUI": {
       "config": "json"
     },
